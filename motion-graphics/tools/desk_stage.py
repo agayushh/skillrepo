@@ -341,7 +341,8 @@ class Stage:
                 pad = 0.045
                 x0, x1, y0, y1 = max(0, min(xs) - pad), min(1, max(xs) + pad), max(0, min(ys) - pad * 0.6), min(1, max(ys) + pad * 0.6)
                 if (x1 - x0) * (y1 - y0) < 0.75:
-                    region = [round(x0 * cam_w), round(y0 * cam_h), round(x1 * cam_w), round(y1 * cam_h)]
+                    left, top = min(round(x0 * cam_w), cam_w - 64), min(round(y0 * cam_h), cam_h - 64)  # never empty, also while a page is still outside the picture
+                    region = [left, top, max(round(x1 * cam_w), left + 64), max(round(y1 * cam_h), top + 64)]
             if dry:
                 work[0] += 1
                 work[1] += (region[2] - region[0]) * (region[3] - region[1]) / cam_w / cam_h if region else 2 if settled else 1

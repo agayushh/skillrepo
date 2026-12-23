@@ -85,7 +85,7 @@ The booklet is `BOOK` (x 60, y 230, 960 by 1540) with the spiral above it; every
 
 ## Shoot it on the desk
 
-The booklet pages can be laid on a photo-scanned desk with real light, shadows and a handheld camera instead of the drawn background. See "Shoot paper on a real desk" in `motion-build`. One finished page per step, each landing on the last.
+The booklet pages can be laid on a photo-scanned desk with real light, shadows and a handheld camera instead of the drawn background. See "Shoot paper on a real desk" in `motion-build`. Tested: one finished page per step, each landing on the last. Use a sheet 1100 wide with the art moved in by 40, because the figure reaches past the 960 page, and leave out the spiral.
 
 ## Checks
 

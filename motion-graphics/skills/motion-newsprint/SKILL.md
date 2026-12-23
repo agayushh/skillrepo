@@ -81,7 +81,7 @@ Page is 1000 x 1500 at `x` 40, `y` 210. Page coordinates: masthead 30 to 235, ri
 
 ## Shoot it on the desk
 
-The front page and the late edition can be laid on a photo-scanned desk with real light, shadows and a handheld camera instead of the drawn background. See "Shoot paper on a real desk" in `motion-build`. Tested on the starter: the page is `st.cut_out(120, "Newsprint", (22, 332, 1036, 1546))` and the late edition `st.cut_out(540, "Newsprint", (22, 38, 1036, 1552))`. The late edition lands on the bad one.
+The front page and the late edition can be laid on a photo-scanned desk with real light, shadows and a handheld camera instead of the drawn background. See "Shoot paper on a real desk" in `motion-build`. Tested: print `FrontPage` and `LatePage` flat inside `<Page x={0} y={0}>` (1000x1500) with every mark in place. The late edition lands on the bad one on "update", turned a few degrees the other way so the old page still shows at the edge.
 
 ## Checks
 

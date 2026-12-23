@@ -47,9 +47,11 @@ A reel can follow every rule above and still look unfinished. These are the faul
 
 Paper, print and stationery styles can leave the drawn background behind. `tools/desk.sh` takes pages from any composition and lays them on a photo-scanned desk in Blender, with window light, real shadows, physics, flames and a handheld phone camera. Use it when a reel should look filmed. It is a render, so never call it real footage.
 
-- Fits styles whose device is a sheet seen from above: `motion-newsprint` (tested), `motion-red-pen`, `motion-receipt-printer`, `motion-instruction-manual`, `motion-paper-zine`, `motion-warmup-calendar`, `motion-comic-page`, `motion-blueprint`, `motion-raw`. Not for screens, glass, 3D scenes or characters.
-- Write `reels/<id>/desk.py`: which frames of the style to print (`PRINTS`), and one physical event per beat. Take the sheet out of its drawn background with `st.cut_out(frame, "<Comp>", (x, y, width, height))`, and pick frames where all marks are already on the page.
-- A page is a still once printed. Pen strokes or ticks that appear while we watch need one print per state, laid on in turn, or stay in the drawn version.
+- Fits styles whose device is a sheet seen from above: `motion-newsprint`, `motion-red-pen`, `motion-receipt-printer`, `motion-instruction-manual` (all four tested), `motion-paper-zine`, `motion-warmup-calendar`, `motion-comic-page`, `motion-blueprint`, `motion-raw`. Not for screens, glass, 3D scenes or characters.
+- Write `reels/<id>/desk.py`: which frames of the style to print (`PRINTS`), and one physical event per beat. Pick states where all marks are already on the page.
+- Print the page flat: export its page component and render it alone in a small `art.tsx`, 1080 wide from the top, without the drawn desk, shadow or camera, then use `st.print`. `st.cut_out(frame, "<Comp>", (x, y, width, height))` takes a sheet out of a finished frame; it is quicker, but the drawn shading comes along.
+- Look at the flat prints before anything else. The drawn camera hides faults at the edge of a sheet: pen loops that run off the paper, a stamp or figure cut by the edge. Give those pages about 5 percent more margin.
+- A page is a still once printed. Pen strokes or ticks that appear while we watch need one print per state, laid on in turn, or stay in the drawn version. The page is also smaller in the frame than in the drawn style, so keep small print out of it.
 - Events, commands and the example (`reels/127-english-desk-print/desk.py`) are in `motion-raw`, section "The desk".
 
 Never use Poppins, Lora, `EndCard`, gradient blobs, gradient text, emoji as icons, or a static logo card.

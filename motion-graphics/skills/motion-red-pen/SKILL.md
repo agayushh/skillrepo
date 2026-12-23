@@ -83,7 +83,7 @@ World coordinates equal screen coordinates at camera scale 1. The page is `PAGE`
 
 ## Shoot it on the desk
 
-The marked-up plan can be laid on a photo-scanned desk with real light, shadows and a handheld camera instead of the drawn background. See "Shoot paper on a real desk" in `motion-build`. Print one state per mark (circled, struck, corrected, approved) and lay each on the last, or keep the drawn version when the moving pen is the point.
+The marked-up plan can be laid on a photo-scanned desk with real light, shadows and a handheld camera instead of the drawn background. See "Shoot paper on a real desk" in `motion-build`. Tested: the crossed-out plan lies there, and the corrected one lands on "instead". Use a sheet 980 wide with the content moved in by 50, because the loops run past the 880 page. Lay a red pen beside it. Keep the drawn version when the moving pen is the point.
 
 ## Checks
 

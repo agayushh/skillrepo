@@ -79,7 +79,7 @@ World coordinates equal screen coordinates at camera scale 1. The slot is at `SL
 
 ## Shoot it on the desk
 
-The finished receipts can be laid on a photo-scanned desk with real light, shadows and a handheld camera instead of the drawn background. See "Shoot paper on a real desk" in `motion-build`. Use it for the bad order and the Mail Infra order side by side; keep the drawn version for the printing itself.
+The finished receipts can be laid on a photo-scanned desk with real light, shadows and a handheld camera instead of the drawn background. See "Shoot paper on a real desk" in `motion-build`. Tested: the bad receipt lies top left, and the Mail Infra one lands bottom right on "receipt", clear of the stamp. Print them 820 wide with a `gap` row of 60 at the end, because the paper normally stops at the printer and cuts the stamp. Keep the drawn version for the printing itself.
 
 ## Checks
 

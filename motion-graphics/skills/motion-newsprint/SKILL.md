@@ -79,6 +79,10 @@ Page is 1000 x 1500 at `x` 40, `y` 210. Page coordinates: masthead 30 to 235, ri
 
 `07-rustle` and `15-whoosh` under the spin, `07-slap` when the page lands, `06-stamp` or `13-slap` on each headline word (-26 dB), `06-pen` for circles and crosses, `06-pen-short` for ticks, `07-stamp` with the rubber stamp, `11-bell` for the late edition, `05-sting` on the end card.
 
+## Shoot it on the desk
+
+The front page and the late edition can be laid on a photo-scanned desk with real light, shadows and a handheld camera instead of the drawn background. See "Shoot paper on a real desk" in `motion-build`. Tested on the starter: the page is `st.cut_out(120, "Newsprint", (22, 332, 1036, 1546))` and the late edition `st.cut_out(540, "Newsprint", (22, 38, 1036, 1552))`. The late edition lands on the bad one.
+
 ## Checks
 
 - Headline lines fit the page width at their size (no clipping at `w`), and every headline word is on screen before the voice moves on.

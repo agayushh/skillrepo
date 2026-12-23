@@ -31,6 +31,27 @@ Quality bar: `studio/src/v4/reel69` (lock screen, real light and colour), `reel7
 11. **Real things behave like real things**: status text, stacking order, ticks, gravity.
 12. **Words.** The brand is "Mailinfra" on screen. No digits anywhere: words, dials, ticks and bars instead. Fictional sender Sam at Willowrig; no real company or app look-alike.
 
+## Finish
+
+A reel can follow every rule above and still look unfinished. These are the faults viewers call "not clean" or "still AI", and each one came from real feedback:
+
+1. **One frame rate.** Everything moves at 30 fps. Objects stepping on twos or threes under a camera that glides judder. Stepped motion is only for styles that are stop motion by name, and there the camera steps too. `qa.py` lists stretches under `judder`.
+2. **Full size.** Render at 1080x1920 or larger and shrink. Never enlarge a smaller render: grain does not hide the softness.
+3. **Nothing passes through anything.** Look at each landing two frames before, on and two frames after contact: corners poking through the sheet above, a prop under a page, an object cut by another.
+4. **Things touch what they rest on**: a tight dark shadow at the contact, a soft one further out. Paper has a fold, a wave or a lifted corner; it is never a perfect rectangle.
+5. **Moving type stays type.** Short motion blur (a fifth of a frame), and arrivals that come in low along the surface, not past the lens as a grey smear over the headline.
+6. **Marks do not collide by accident**: a stamp over an address or a ring through a letter has to look meant.
+7. **No known faults in anything you send**, previews included. If only part of it is ready, say so before the link.
+
+## Shoot paper on a real desk
+
+Paper, print and stationery styles can leave the drawn background behind. `tools/desk.sh` takes pages from any composition and lays them on a photo-scanned desk in Blender, with window light, real shadows, physics, flames and a handheld phone camera. Use it when a reel should look filmed. It is a render, so never call it real footage.
+
+- Fits styles whose device is a sheet seen from above: `motion-newsprint` (tested), `motion-red-pen`, `motion-receipt-printer`, `motion-instruction-manual`, `motion-paper-zine`, `motion-warmup-calendar`, `motion-comic-page`, `motion-blueprint`, `motion-raw`. Not for screens, glass, 3D scenes or characters.
+- Write `reels/<id>/desk.py`: which frames of the style to print (`PRINTS`), and one physical event per beat. Take the sheet out of its drawn background with `st.cut_out(frame, "<Comp>", (x, y, width, height))`, and pick frames where all marks are already on the page.
+- A page is a still once printed. Pen strokes or ticks that appear while we watch need one print per state, laid on in turn, or stay in the drawn version.
+- Events, commands and the example (`reels/127-english-desk-print/desk.py`) are in `motion-raw`, section "The desk".
+
 Never use Poppins, Lora, `EndCard`, gradient blobs, gradient text, emoji as icons, or a static logo card.
 
 ## Code
@@ -46,4 +67,5 @@ Never use Poppins, Lora, `EndCard`, gradient blobs, gradient text, emoji as icon
 2. Stills every 30 frames plus every transition: `cd studio && JOBS=2 nice node stills.mjs src/v4/reel<NN>/entry.ts <Comp> <absolute folder> <frames>`. Look at all of them.
 3. After the render, look at the busiest transitions in the video itself, not only the stills.
 4. Scan every frame for one-frame glitches: `.venv/bin/python tools/flashes.py out/v4/final/<name>.mp4`. Look at each flagged frame with its neighbours: a sign flicker or a shake is fine, a missing element means render again. Always do this when the render log shows `react-dom` lines.
-5. `motion-review` for the rubric and the slop checklist.
+5. Read `judder` and `pops` in the `qa.py` report, and for desk reels run `tools/desk.sh check <id>`, which finds pages that cut through each other before anything is rendered.
+6. `motion-review` for the rubric and the slop checklist.

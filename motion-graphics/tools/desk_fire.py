@@ -41,9 +41,15 @@ def main() -> None:
     def carry(q, keep):
         return cv2.remap(q, xx - u, yy - v, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT) * keep
 
+    out_now, last = np.zeros((gh, GW), np.float32), clean
     for f in range(a.first, a.last + 1):
         img = cv2.imread(str((a.frames / f"{f:04}.png").resolve()))
         src = embers(img) * np.clip(cv2.absdiff(img, clean).max(2) / 255.0 * 5 - 0.6, 0, 1).astype(np.float32)  # ink does not change, embers do
+        moved = cv2.resize(cv2.absdiff(img, last).max(2).astype(np.float32) / 255, (GW, gh), interpolation=cv2.INTER_AREA)
+        out_now = np.maximum(out_now, np.clip(cv2.GaussianBlur(moved, (0, 0), GW / 25) * 12 - 1.4, 0, 1))  # a page over the flames puts them out, and its red ink is not fire
+        src *= 1 - cv2.resize(out_now, (w, h))
+        heat *= 1 - out_now
+        last = img
         src = cv2.resize(cv2.GaussianBlur(src, (0, 0), w / 500), (GW, gh), interpolation=cv2.INTER_AREA)
         src = np.clip(src * 5, 0, 1)
         for _ in range(4):

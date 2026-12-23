@@ -101,7 +101,6 @@ class Stage:
 
         def set_fire(f):
             lit = f < stop - 1
-            self.scene.render.use_persistent_data = lit  # kept data turns the burned page black once everything around it is still
             fire(front(f), lit)
             return round(front(f), 4), lit
 

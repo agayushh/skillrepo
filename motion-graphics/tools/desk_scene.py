@@ -26,7 +26,6 @@ def reset(assets: pathlib.Path, width: int, height: int, samples: int) -> bpy.ty
     s.cycles.denoising_quality = "BALANCED"
     s.cycles.max_bounces = 4
     s.cycles.caustics_reflective = s.cycles.caustics_refractive = False
-    s.render.use_persistent_data = True
     s.render.resolution_x, s.render.resolution_y = width, height
     s.render.resolution_percentage = 100
     s.render.fps = 30

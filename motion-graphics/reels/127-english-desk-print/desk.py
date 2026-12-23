@@ -1,4 +1,6 @@
 """Reel 127: the printed pages of reel 126, on a real desk. Each beat is one take with one physical event."""
+import math
+
 import desk_scene as d
 from desk_stage import Stage, reel
 
@@ -68,9 +70,18 @@ def domains(a):
         st.deal(o, t(25) + 4 + i * 8, x, y, r, 0.024, 60 + i)
     st.toss(st.print(9, 365), t(25) - 9, 0.0, 1.36, 1.5, 0.012, 51, 2.3, 2.3 * 365 / 1080, corner=0.04, covered=t(30))
     st.toss(st.print(10, 540), t(30) - 9, 0.02, 1.36, -1.5, 0.055, 52, 2.3, 1.15, corner=0.04, covered=t(32))
-    st.toss(st.print(11, 545), t(32) - 9, -0.02, 1.36, 1, 0.095, 53, 2.3, 2.3 * 545 / 1080, corner=0.04, covered=t(37))
-    st.toss(raw(st, 552), t(37) - 9, 0.0, 0.1, -2.5, 0.135, 54, 2.3, 3.25, corner=0.06)
+    st.toss(st.print(11, 545), t(32) - 9, -0.02, 1.36, 1, 0.095, 53, 2.3, 2.3 * 545 / 1080, corner=0.04)
     st.sunrise(t(32) - 4)
+    st.camera((0.1, -2.0, 5.5), (0.0, 0.02, 0), 40)
+    return st
+
+
+def limits(a):
+    """The sun stays out. The page gets a bare desk: on top of white strips and envelopes its outline was lost."""
+    st = Stage(a, room=0.62, sun=(11, 140, 33), cool=0.6)
+    st.sun.data.angle = math.radians(1.6)
+    st.props((-0.95, 2.85, 100), None)
+    st.toss(raw(st, 552), t(37) - 9, 0.0, 0.03, -2.5, 0.012, 54)
     st.camera((0.1, -2.0, 5.5), (0.0, 0.02, 0), 40)
     return st
 
@@ -89,6 +100,7 @@ BEATS = {
     "bounces": (t(9) - 9, t(12) - 9, bounces),
     "offer": (t(12) - 9, t(17) - 9, offer),
     "one": (t(17) - 9, t(25) - 9, one),
-    "domains": (t(25) - 9, t(39) - 9, domains),
+    "domains": (t(25) - 9, t(37) - 9, domains),
+    "limits": (t(37) - 9, t(39) - 9, limits),
     "close": (t(39) - 9, END, close),
 }

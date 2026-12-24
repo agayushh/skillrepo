@@ -1,0 +1,314 @@
+[
+ {
+  "text": "Starting",
+  "start": 0.0,
+  "end": 0.48,
+  "line": 0
+ },
+ {
+  "text": "route...",
+  "start": 0.56,
+  "end": 1.36,
+  "line": 0
+ },
+ {
+  "text": "to",
+  "start": 1.44,
+  "end": 1.52,
+  "line": 0
+ },
+ {
+  "text": "the",
+  "start": 1.6,
+  "end": 1.68,
+  "line": 0
+ },
+ {
+  "text": "inbox.",
+  "start": 1.96,
+  "end": 2.408,
+  "line": 0
+ },
+ {
+  "text": "You",
+  "start": 3.053,
+  "end": 3.213,
+  "line": 1
+ },
+ {
+  "text": "have",
+  "start": 3.293,
+  "end": 3.453,
+  "line": 1
+ },
+ {
+  "text": "chosen:",
+  "start": 3.933,
+  "end": 4.493,
+  "line": 1
+ },
+ {
+  "text": "one",
+  "start": 4.573,
+  "end": 4.653,
+  "line": 1
+ },
+ {
+  "text": "domain,",
+  "start": 4.733,
+  "end": 5.613,
+  "line": 1
+ },
+ {
+  "text": "full",
+  "start": 5.693,
+  "end": 5.853,
+  "line": 1
+ },
+ {
+  "text": "speed.",
+  "start": 5.933,
+  "end": 6.973,
+  "line": 1
+ },
+ {
+  "text": "You",
+  "start": 7.517,
+  "end": 7.677,
+  "line": 3
+ },
+ {
+  "text": "have",
+  "start": 7.757,
+  "end": 7.837,
+  "line": 3
+ },
+ {
+  "text": "arrived.",
+  "start": 7.917,
+  "end": 8.957,
+  "line": 3
+ },
+ {
+  "text": "At",
+  "start": 9.077,
+  "end": 9.197,
+  "line": 3
+ },
+ {
+  "text": "spam.",
+  "start": 9.477,
+  "end": 9.875,
+  "line": 3
+ },
+ {
+  "text": "Your",
+  "start": 10.417,
+  "end": 10.577,
+  "line": 4
+ },
+ {
+  "text": "invoices",
+  "start": 10.657,
+  "end": 11.137,
+  "line": 4
+ },
+ {
+  "text": "are",
+  "start": 11.217,
+  "end": 11.297,
+  "line": 4
+ },
+ {
+  "text": "here",
+  "start": 11.377,
+  "end": 11.537,
+  "line": 4
+ },
+ {
+  "text": "too.",
+  "start": 11.617,
+  "end": 12.011,
+  "line": 4
+ },
+ {
+  "text": "Recalculating.",
+  "start": 12.788,
+  "end": 13.851,
+  "line": 5
+ },
+ {
+  "text": "Take",
+  "start": 14.429,
+  "end": 14.669,
+  "line": 6
+ },
+ {
+  "text": "the",
+  "start": 14.749,
+  "end": 14.829,
+  "line": 6
+ },
+ {
+  "text": "side",
+  "start": 14.989,
+  "end": 15.149,
+  "line": 6
+ },
+ {
+  "text": "road.",
+  "start": 15.309,
+  "end": 15.61,
+  "line": 6
+ },
+ {
+  "text": "Separate",
+  "start": 15.965,
+  "end": 16.445,
+  "line": 6
+ },
+ {
+  "text": "sending",
+  "start": 16.525,
+  "end": 16.845,
+  "line": 6
+ },
+ {
+  "text": "domains.",
+  "start": 16.925,
+  "end": 18.045,
+  "line": 6
+ },
+ {
+  "text": "Start",
+  "start": 18.395,
+  "end": 18.795,
+  "line": 7
+ },
+ {
+  "text": "slow.",
+  "start": 18.875,
+  "end": 19.472,
+  "line": 7
+ },
+ {
+  "text": "Let",
+  "start": 19.896,
+  "end": 20.056,
+  "line": 7
+ },
+ {
+  "text": "them",
+  "start": 20.176,
+  "end": 20.296,
+  "line": 7
+ },
+ {
+  "text": "warm",
+  "start": 20.416,
+  "end": 20.536,
+  "line": 7
+ },
+ {
+  "text": "up.",
+  "start": 20.616,
+  "end": 20.968,
+  "line": 7
+ },
+ {
+  "text": "You",
+  "start": 21.762,
+  "end": 21.922,
+  "line": 10
+ },
+ {
+  "text": "have",
+  "start": 22.002,
+  "end": 22.082,
+  "line": 10
+ },
+ {
+  "text": "arrived.",
+  "start": 22.242,
+  "end": 23.202,
+  "line": 10
+ },
+ {
+  "text": "Inbox.",
+  "start": 23.282,
+  "end": 23.987,
+  "line": 10
+ },
+ {
+  "text": "Route",
+  "start": 24.732,
+  "end": 24.972,
+  "line": 11
+ },
+ {
+  "text": "by",
+  "start": 25.052,
+  "end": 25.212,
+  "line": 11
+ },
+ {
+  "text": "Mailinfra",
+  "start": 25.292,
+  "end": 26.412,
+  "line": 11
+ },
+ {
+  "text": "Start",
+  "start": 26.373,
+  "end": 26.693,
+  "line": 12
+ },
+ {
+  "text": "free",
+  "start": 26.773,
+  "end": 27.173,
+  "line": 12
+ },
+ {
+  "text": "at",
+  "start": 27.333,
+  "end": 27.493,
+  "line": 12
+ },
+ {
+  "text": "mailinfra.co",
+  "start": 27.573,
+  "end": 29.093,
+  "line": 12
+ },
+ {
+  "text": "Only",
+  "start": 29.213,
+  "end": 29.613,
+  "line": 13
+ },
+ {
+  "text": "pay",
+  "start": 29.693,
+  "end": 29.933,
+  "line": 13
+ },
+ {
+  "text": "when",
+  "start": 30.013,
+  "end": 30.093,
+  "line": 13
+ },
+ {
+  "text": "it",
+  "start": 30.173,
+  "end": 30.253,
+  "line": 13
+ },
+ {
+  "text": "works.",
+  "start": 30.333,
+  "end": 30.868,
+  "line": 13
+ }
+]

@@ -16,6 +16,7 @@ if [ -z "${NEON_AWAKE:-}" ] && command -v systemd-inhibit > /dev/null && systemd
 fi
 case "$step" in
 setup)
+  ldconfig -p | grep -q libEGL.so.1 || echo "Blender needs libEGL: apt-get install -y libegl1 libgl1 libxkbcommon0 libsm6 libxi6 libxxf86vm1 libxfixes3 libxrender1"
   [ -x "$py" ] || uv venv --python 3.13 out/neon/venv
   uv pip install --python "$py" bpy==5.3.1 numpy scipy opencv-python-headless OpenEXR pillow shapely
   "$py" -c "import bpy, cv2, OpenEXR, shapely, scipy; print('Blender', bpy.app.version_string)"

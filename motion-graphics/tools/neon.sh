@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Shoot a neon sign (motion-neon-sign), one step at a time. A reel is reels/<id>/film.py: the sign, the camera, the timing.
 #   tools/neon.sh setup                          once: Blender as a Python module and the rest, about 1.3 GB, no sudo
-#   tools/neon.sh new    <id>                    start from reel 135
+#   tools/neon.sh new    <id>                    start from reel 156
 #   tools/neon.sh check  <id>                    small plates of every view, then a sheet of finished frames
 #   tools/neon.sh plates <id>                    the long step; run it again after an interruption and it carries on
 #   tools/neon.sh film   <id>                    light, camera, rain, sound; minutes, so words, flicker and timing can change late
@@ -16,6 +16,7 @@ if [ -z "${NEON_AWAKE:-}" ] && command -v systemd-inhibit > /dev/null && systemd
 fi
 case "$step" in
 setup)
+  ldconfig -p | grep libEGL.so.1 > /dev/null || echo "Blender needs libEGL: apt-get install -y libegl1 libgl1 libxkbcommon0 libsm6 libxi6 libxxf86vm1 libxfixes3 libxrender1"
   [ -x "$py" ] || uv venv --python 3.13 out/neon/venv
   uv pip install --python "$py" bpy==5.3.1 numpy scipy opencv-python-headless OpenEXR pillow shapely
   "$py" -c "import bpy, cv2, OpenEXR, shapely, scipy; print('Blender', bpy.app.version_string)"
@@ -23,7 +24,7 @@ setup)
 new)
   [ ! -e "reels/$id" ] || { echo "$id already exists"; exit 1; }
   mkdir -p "reels/$id"
-  sed "s/135-english-neon-sign/$id/" reels/135-english-neon-sign/film.py > "reels/$id/film.py"
+  sed "s/156-english-neon-sign/$id/" reels/156-english-neon-sign/film.py > "reels/$id/film.py"
   echo "put vo.wav and words.json in studio/public/vo/$id, then change the sign (build), VIEWS, SHOTS and the word numbers in reels/$id/film.py"
   ;;
 check)

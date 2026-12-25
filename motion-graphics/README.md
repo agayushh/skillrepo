@@ -33,7 +33,7 @@ Voiced motion graphics reels (1080x1920, 30 fps, no footage) for Mail Infra, bui
 | `skills/motion-replicate/SKILL.md` | skill 27: recreate a reference video frame by frame as a Mail Infra reel, measured and compared beside the original |
 | `skills/motion-launch-film/SKILL.md` | skill 28: a light product launch film, word-by-word headlines on an accent pill, cards that rise, a progress line lighting each step, tags that wipe from SPAM to INBOX |
 | `skills/motion-evidence-board/SKILL.md` | skill 29: a detective corkboard, typed clue cards, red string to a suspect stamped GUILTY, then green sticky notes and CASE CLOSED |
-| `skills/motion-neon-sign/SKILL.md` | skill 30: a real neon sign on wet brick at night, path-traced with one light layer per tube: SPRING CAMPAIGN loses letters until it says SPAM, then warms back up (reel 135; reel 32 is the earlier drawn version) |
+| `skills/motion-neon-sign/SKILL.md` | skill 30: a real neon sign on wet brick at night, path-traced with one light layer per tube: SPRING CAMPAIGN loses letters until it says SPAM, then warms back up (reel 156; reel 32 is the earlier drawn version) |
 | `skills/motion-vital-signs/SKILL.md` | skill 31: a patient monitor where the ECG speeds up, alarms pop, it flatlines, then a defibrillator shock brings back a steady green pulse |
 | `skills/motion-bento-grid/SKILL.md` | skill 32: a product bento grid of rounded tiles, the camera focusing each tile while the rest dim, a small animation inside every tile |
 | `skills/motion-recipe/SKILL.md` | skill 33: a top-down cooking show, everything burnt in one pan with a SPAM tag, then separate bowls on low heat and a dish served to INBOX |
@@ -71,6 +71,27 @@ Voiced motion graphics reels (1080x1920, 30 fps, no footage) for Mail Infra, bui
 | `skills/motion-heist-plan/SKILL.md` | skill 65: a heist blueprint under a lamp: plan A trips every alarm, plan B walks a new crew in one at a time |
 | `skills/motion-nature-doc/SKILL.md` | skill 66: a painted wildlife documentary where the spam filter stalks the herd and the elders travel slowly |
 | `skills/motion-tarot-reading/SKILL.md` | skill 67: a candlelit tarot reading from the Tower and the Hermit to the Star |
+| `skills/motion-vending-machine/SKILL.md` | skill 68: an office vending machine that jams on one domain, then a new machine with one row per sending domain |
+| `skills/motion-trading-cards/SKILL.md` | skill 69: a rare foil trading card played until it burns into spam, then a deck of common cards that level up |
+| `skills/motion-choose-path/SKILL.md` | skill 70: a choose-your-path game book: the rushed choice reaches a bad ending, the setup reaches a good one |
+| `skills/motion-chain-reaction/SKILL.md` | skill 71: a pegboard chain reaction where one push tips everything into spam, then three slow tracks ring the bell |
+| `skills/motion-isometric-city/SKILL.md` | skill 72: a tilt-shift miniature city where one post office jams, then small new offices each run their own domain |
+| `skills/motion-safety-card/SKILL.md` | skill 73: an airline safety card where envelope passengers brace for spam and note the exits |
+| `skills/motion-nutrition-label/SKILL.md` | skill 74: a cereal box on a supermarket shelf whose nutrition label reads like a sending setup |
+| `skills/motion-wrapped-stories/SKILL.md` | skill 75: a year in review story deck where this year ends in spam and next year ends in the inbox |
+| `skills/motion-railway-platform/SKILL.md` | skill 76: an Indian railway platform at dusk where the overloaded Cold Email Express is shunted into the spam yard |
+| `skills/motion-loading-screen/SKILL.md` | skill 77: a game loading screen where the campaign bar fills, snaps back to spam, then restarts on three domains |
+| `skills/motion-crossword/SKILL.md` | skill 78: a newspaper crossword on a cafe table where SPAM and INVOICES cross and the fix gets inked in |
+| `skills/motion-kirana-ledger/SKILL.md` | skill 79: a neighbourhood kirana shop's credit ledger where Lala ji refuses the whole list on credit, like a spam filter |
+| `skills/motion-museum-exhibit/SKILL.md` | skill 80: a museum walk-through with glass cases, plinths, brass labels and an audio-guide caption pill |
+| `skills/motion-smartwatch-rings/SKILL.md` | skill 82: a fitness smartwatch face with activity rings, a pace gauge, a training plan and achievement badges |
+| `skills/motion-claw-machine/SKILL.md` | skill 81: an arcade claw machine cabinet with plush envelopes, a joystick, a PAKDO button and SPAM and INBOX chutes |
+| `skills/motion-escape-room/SKILL.md` | skill 83: an escape room with a brass word-wheel padlock, UV-torch clue cards, a caged prop, an hourglass and a glowing EXIT sign |
+| `skills/motion-jigsaw-puzzle/SKILL.md` | skill 85: a top-down jigsaw puzzle on a wooden table with a box lid, big labelled pieces and a hand placing them |
+| `skills/motion-radio-show/SKILL.md` | skill 86: a late-night radio studio with a big mic, a soft ON AIR sign, a call screener, a mixing desk with taped channels and VU needles |
+| `skills/motion-poker-table/SKILL.md` | skill 84: a top-down green felt poker table with big chip stacks, gloved dealer hands, a river of cards and a rail |
+| `skills/motion-movie-trailer/SKILL.md` | skill 87: a cinematic movie trailer with big title cards, full-frame film shots, theatre marquees and a closing poster |
+| `skills/motion-kite-fight/SKILL.md` | skill 88: a Sankranti rooftop kite fight at golden hour with illustrated kites, manjha spools, terraces and a painted wall call to action |
 | `skills/motion-brief/SKILL.md` | process: the idea, structure, hook and script |
 | `skills/motion-voice/SKILL.md` | process: approved voices, takes, timing |
 | `skills/motion-sound/SKILL.md` | process: a bed cut to the reel, sound cues, the mix |
@@ -130,8 +151,12 @@ python3 -I tools/music.py reels/<id>/music.json --out studio/public/music/<id> -
 | `78-english-launch-film` | one envelope against the filter, shot like a keynote film | Brian |
 | `79-hinglish-pocket-pet` | your domain is a toy pet that gets overfed | Raju |
 | `80-english-pixel-quest` | an envelope hero falls into spam, then tries again the right way | Jade |
+| `81-english-terminal` | why is nobody replying: alone in a night office, a terminal checks the copy and the list, then traces the silence to one domain carrying cold email, invoices and password resets | Brian |
 | `82-hinglish-retro-desktop` | an old computer hides the real error under Details | Pari |
 | `83-english-marble-jar` | the good jar breaks and takes every marble with it | Jade |
+| `86-english-tier-list` | honest rankings: a glossy tier board where the boring subject line lands in C, Monday sends in D, the main domain cracks the F tray and the setup takes S | Brian |
+| `96-english-instruction-manual` | some assembly required: a flat-pack manual for cold email, with the warning page everyone skips, the records as small parts and a warm-up that should feel boring | Brian |
+| `108-english-sports-broadcast` | quiet, please: a hushed golf broadcast where the cold email putt off the main domain rolls into the spam pond, then the replay on a warmed-up domain drops into the inbox | Brian |
 | `114-english-fable-book` | a pop-up storybook gatekeeper decides whose letters pass | Brian |
 | `124-hinglish-marble-jar` | a courtyard game of kanche: one jar breaks, many hold | Guddu |
 | `125-english-marble-jar` | two jars, same marbles, and a filter that watches how fast they land | Brian |
@@ -144,7 +169,28 @@ python3 -I tools/music.py reels/<id>/music.json --out studio/public/music/<id> -
 | `132-english-heist-plan` | the plan: rushing the front door trips the alarms, a new crew gets into the vault | Jade |
 | `133-english-nature-doc` | the herd: a young domain rushes and the filter pounces, the elders move slowly | Brian |
 | `134-english-tarot-reading` | three cards: the Tower, the Hermit and the Star read a cold email's fate | Jade |
-| `135-english-neon-sign` | a sign that says SPRING CAMPAIGN loses letters until it says SPAM; the transformer under it is your real domain | Brian, recut from reel 69 |
+| `135-hinglish-vending-machine` | vending machine: the whole list jams the coil, a new machine takes a few a day | Sanket |
+| `136-english-trading-cards` | the deck: the rarest card is played until it burns, common cards level up slowly | Jade |
+| `137-english-choose-path` | choose your path: send it all today for a bad ending, or set it up for a good one | Brian |
+| `138-english-chain-reaction` | one push: a domino run from the main domain ends in the spam crate, three tracks ring the bell | Jade |
+| `139-hinglish-isometric-city` | shehar: the city's one post office jams on cold email, new small offices open with their own domains | Hinglish |
+| `140-english-safety-card` | in case of spam: a safety card shows the brace position, the exits and the main domain's mask first | Brian |
+| `141-english-nutrition-label` | read the label: a cold email cereal box warns it may cause spam, the better recipe ships with three domains | Brian |
+| `142-english-wrapped-stories` | your year: a year in review story shows spam as the top destination, then next year with three domains and the inbox | Jade |
+| `143-hinglish-railway-platform` | platform: the overloaded cold email train is switched into the spam yard, three short trains leave on time | Hinglish |
+| `144-english-loading-screen` | still loading: the sending bar snaps back to spam, a restart loads three warmed domains and a reply | Jade |
+| `145-english-crossword` | inbox solved: a fountain pen inks spam and invoices crossing, then domains, warm-up and limits, and circles inbox | Brian |
+| `146-hinglish-kirana-ledger` | udhaar: Lala ji crosses out a new customer's full credit list, the smart customer opens separate accounts and builds trust | Hinglish |
+| `147-english-museum-exhibit` | the museum: the old wing keeps the spam blast and its stamped invoices under glass, the modern wing shows separate warmed domains and a reply on loan | English |
+| `148-hinglish-claw-machine` | claw: one claw grabs the whole heap of plushes and drops it in the SPAM chute, then three small claws take one plush a day and win a reply | Hinglish |
+| `149-english-smartwatch-rings` | close your rings: the watch coach warns the whole list on day one is too fast, then a training plan warms separate domains until the rings close | English |
+| `150-english-escape-room` | escape room: locked in the spam folder, the clues reveal one domain and one day, and the padlock opens on split, warm, limit, safe | English |
+| `151-english-poker-table` | all in: the company domain stack goes all in on cold email and loses to the spam river, then small domain stacks bet a few chips a day and win a reply | English |
+| `152-hinglish-jigsaw-puzzle` | puzzle: the main domain piece is forced in with the whole list and the puzzle scatters, then the right pieces click in and the last piece is a reply | Hinglish |
+| `153-english-radio-show` | late night: a caller's cold emails get no replies, every fader slams up from one domain into spam, then warmed domain channels bring a reply | English |
+| `154-english-movie-trailer` | coming soon: in a world where every inbox has a filter, one company sends everything from one domain, then separate domains star in the sequel and one reply changes everything | English |
+| `155-hinglish-kite-fight` | patang: one brother flies every email off one domain kite until the spam filter's manjha cuts it, then three domain kites rise slowly and a reply comes home | Hinglish |
+| `156-english-neon-sign` | a sign that says SPRING CAMPAIGN loses letters until it says SPAM; the transformer under it is your real domain | Brian, recut from reel 69 |
 
 ## Reels
 

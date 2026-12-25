@@ -5,11 +5,11 @@ description: Make voiced neon sign reels (1080x1920, 30 fps) that look filmed on
 
 # motion-neon-sign
 
-The sign is the story. It says one thing when it is whole and another when half of it is dead, and the reason it died is a real thing on the wall under it. In reel 135 a sign reads SPRING CAMPAIGN, everything hangs on one transformer marked YOUR REAL DOMAIN, letters go out until only SP and AM are lit, then three boxes marked SENDING DOMAIN bring it back slowly.
+The sign is the story. It says one thing when it is whole and another when half of it is dead, and the reason it died is a real thing on the wall under it. In reel 156 a sign reads SPRING CAMPAIGN, everything hangs on one transformer marked YOUR REAL DOMAIN, letters go out until only SP and AM are lit, then three boxes marked SENDING DOMAIN bring it back slowly.
 
 > **Build to `motion-build`.** It decides safe zones, words and the ending; `motion-brief`, `motion-voice` and `motion-sound` decide the script, the voice and the mix. This skill supplies the device and the picture.
 
-Example: `reels/135-english-neon-sign/film.py` (the sign, the cameras and the timing, one file). Reel 32 and `studio/src/v4/starter-neon-sign/` are the earlier drawn version, kept for quick drafts; do not use them for a finished reel.
+Example: `reels/156-english-neon-sign/film.py` (the sign, the cameras and the timing, one file). Reel 32 and `studio/src/v4/starter-neon-sign/` are the earlier drawn version, kept for quick drafts; do not use them for a finished reel.
 
 ## Why it looks real
 
@@ -22,7 +22,7 @@ Example: `reels/135-english-neon-sign/film.py` (the sign, the cameras and the ti
 
 ```bash
 tools/neon.sh setup                         # once: Blender as a Python module, no sudo
-tools/neon.sh new    <NN>-<language>-<slug> # copies reel 135's film.py
+tools/neon.sh new    <NN>-<language>-<slug> # copies reel 156's film.py
 tools/neon.sh check  <id>                   # small plates of every view and a sheet of frames
 tools/neon.sh plates <id>                   # the long step; carries on after an interruption
 tools/neon.sh film   <id>                   # mixes the light, the camera, the rain
@@ -57,7 +57,7 @@ Find the bad word inside the good one, in order: SPRING CAMPAIGN holds SP and AM
 
 ## Light over time
 
-`level(group, frame)` returns how bright a layer is. The behaviours in reel 135:
+`level(group, frame)` returns how bright a layer is. The behaviours in reel 156:
 
 | Behaviour | Function | Looks like |
 |---|---|---|
@@ -107,5 +107,5 @@ Hard cuts on words. The offer lights as the voice says it and holds two seconds;
 
 - OPEN and CLOSED, VACANCY and NO VACANCY: one word lights the other's meaning.
 - An arrow that chases, one layer per bulb.
-- A Hinglish sign in Latin letters, or Devanagari strokes added to `neon_type.py`.
+- A Hinglish sign in Latin letters, or Devanagari strokes added to `neon_type.py`. Hindi captions need `CAPTION_FONT` in `film.py`: a file in `studio/public/fonts` that has Devanagari.
 - A window sign with the street reflected in the pane.

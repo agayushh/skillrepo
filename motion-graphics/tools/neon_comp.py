@@ -233,9 +233,14 @@ class Reel:
             if a <= f < b:
                 key = text
                 if key not in self.fonts:
-                    size = 66
-                    font = ImageFont.truetype(str(ROOT / "studio/public/fonts/r6-Geist-Variable.ttf"), size)
-                    font.set_variation_by_axes([680])
+                    size, own = 66, self.film.get("CAPTION_FONT")  # a file in studio/public/fonts, for scripts Geist does not have
+                    while True:
+                        font = ImageFont.truetype(str(ROOT / "studio/public/fonts" / (own or "r6-Geist-Variable.ttf")), size)
+                        if not own:
+                            font.set_variation_by_axes([680])
+                        if font.getlength(text) <= 930 or size <= 54:
+                            break
+                        size -= 2
                     im = Image.new("L", (W, 190))
                     ImageDraw.Draw(im).text((W / 2, 95), text, font=font, fill=255, anchor="mm")
                     m = np.asarray(im, np.float32) / 255
